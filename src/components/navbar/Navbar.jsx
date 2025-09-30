@@ -29,16 +29,16 @@ const Navbar = () => {
         </motion.span>
 
         <div className="social">
-          <a href="">
+          <a href="https://www.facebook.com/harshit.thakur.501598">
             <img src="/facebook.png" alt="" />
           </a>
-          <a href="">
+          <a href="https://www.instagram.com/thakur_harsh.__/">
             <img src="/instagram.png" alt="" />
           </a>
-          <a href="">
+          <a href="https://github.com/Harshthakur2411">
             <img src="/github.png" alt="" />
           </a>
-          <a href="">
+          <a href="https://www.linkedin.com/in/harshit-singh-126656277/">
             <img src="/linkedin.png" alt="" />
           </a>
         </div>
