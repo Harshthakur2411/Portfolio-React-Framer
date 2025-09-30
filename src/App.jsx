@@ -8,6 +8,8 @@ import Projects from "./components/projects/Projects";
 import Contact from "./components/contact/Contact";
 import Cursor from "./components/cursor/Cursor";
 const App = () => {
+const projectsRef = useRef(null);
+const contactRef = useRef(null);  
   return (
     <div>
       <Cursor />
@@ -22,11 +24,11 @@ const App = () => {
       <section id="Skills">
         <Skills />
       </section>
-      <section id="Projects">
+      <section ref={projectsRef} id="Projects">
         <Parallax type="Projects" />
       </section>
       <Projects />
-      <section id="Contact">
+      <section id="Contact" ref={contactRef}>
         <Contact />
       </section>
     </div>
