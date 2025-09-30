@@ -40,6 +40,10 @@ const slideVarints = {
     },
   },
 };
+const Hero = ({ projectsRef, contactRef }) => {
+  const scrollToSection = (ref) => {
+    ref.current?.scrollIntoView({ behavior: "smooth" });
+  };
 
 const Hero = () => {
   return (
@@ -56,9 +60,10 @@ const Hero = () => {
             Software Engineering Student
           </motion.h1>
           <motion.div variants={textVarints} className="btn">
-            <motion.button variants={textVarints}>See My Work</motion.button>
+            <motion.button  variants={textVarints}  onClick={() => scrollToSection(projectsRef)>See My Work</motion.button>
             <motion.button
               variants={textVarints}
+              onClick={() => scrollToSection(contactRef)}
               
             >
               Contact Me
